@@ -1,6 +1,6 @@
 ---
 created_at: 2025/07/25 23:22
-last_modify_at: 2025/07/27 23:14
+last_modify_at: 2025/12/27 21:25
 ---
 
 # 深度学习的数学
@@ -224,6 +224,7 @@ $$
 $$
 
 当两个向量$\mathbf{a}$、$\mathbf{b}$的大小固定时，根据柯西-施瓦茨不等式，可以得出以下事实：
+
 - 当两个向量方向相反时候，内积取得最小值。
 - 当两个向量不平行时，内积取值取平行时的中间值。
 - 当两个向量方法相同时候，内积取得最大值。
@@ -323,7 +324,7 @@ $$
 
 #### Hadamard乘积
 
-对于相同形状的矩阵$A$、$B$，将相同位置的元素相乘，由此产生的矩阵称为矩阵$A$、$B$的 Hadamard 乘积，用$A \odot B$表示。
+对于相同形状的矩阵$A$、$B$，将相同位置的元素相乘，由此产生的矩阵称为矩阵$A$、$B$的 Hadamard 乘积（阿达马积），用$A \odot B$表示。
 
 例如，当$A = \left (
 \begin{matrix}
@@ -742,7 +743,7 @@ $$
 根据近似公式，以下关系式成立：
 
 $$
-\Delta z = \frac{\partial f(x, y)}{\partial x}\Delta + \frac{\partial f(x,y)}{\partial y}\Delta y \quad{(2)}
+\Delta z = \frac{\partial f(x, y)}{\partial x}\Delta x + \frac{\partial f(x,y)}{\partial y}\Delta y \quad{(2)}
 $$
 
 而上面公式可以表示成下面的两个向量的内积：
@@ -775,7 +776,7 @@ $$
 (\Delta x, \Delta y) = -\eta(\frac{\partial f(x, y)}{\partial x}, \frac{\partial f(x, y)}{\partial y}) \quad{(\eta 为正的微小常数)} \quad(5)
 $$
 
-上面基本式中的$(\frac{\partial f(x, y)}{\partial x}, \frac{\partial f(x, y)}{\partial y})$称为函数$f(x, y)$在点$(x, y)$处的**梯度（gradient)**,这个名字来自于它给出了最陡的坡度方向。
+上面基本式中的$(\frac{\partial f(x, y)}{\partial x}, \frac{\partial f(x, y)}{\partial y})$称为函数$f(x, y)$在点$(x, y)$处的**梯度(gradient)**,这个名字来自于它给出了最陡的坡度方向。
 
 利用关系式(5),如果从点$(x,y)$向点$(x+\Delta x, y + \Delta y)$移动(6),就可以从图像上点$(x, y)$的位置最快速地下坡。
 
@@ -803,7 +804,7 @@ $$
 
 就能够沿着函数减小得最快的方向移动。因此，反复依照上述 (8) 来移动，就能够在 $n$ 维空间中算出坡度最陡的方向，从而找到最小值点。这就是 $n$ 变量情况下的梯度下降法。
 
-为了简洁表示梯度，这里引入了$\nabla$符号，$\nabla$称为哈密顿算子，它源于希腊竖琴的形象,其定义如下：
+为了简洁表示梯度，这里引入了$\nabla$符号，$\nabla$称为**哈密顿算子**，它源于希腊竖琴的形象,其定义如下：
 
 $$
 \nabla f = (\frac{\partial f}{\partial x_1}, \frac{\partial f}{\partial x_2}, \cdots, \frac{\partial f}{\partial x_n})

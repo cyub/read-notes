@@ -122,3 +122,7 @@
 .md-typeset .footnote hr {
     margin-top: 0.2em;
 }
+
+.md-main .md-grid {
+    max-width: 72rem;
+}
